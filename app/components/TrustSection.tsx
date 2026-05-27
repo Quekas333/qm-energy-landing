@@ -87,7 +87,13 @@ export default function TrustSection() {
               transition={{ duration: 0.6, delay: i * 0.14 }}
               className="card-dark p-8 flex flex-col items-center gap-4 text-center"
             >
-              <div className="font-display text-[clamp(3.5rem,8vw,5rem)] leading-none text-[#22E07D] glow-green-text">
+              <div
+                className="font-display text-[clamp(3.5rem,8vw,5rem)] leading-none text-[#22E07D]"
+                style={{
+                  textShadow: "0 0 60px rgba(34, 224, 125, 0.35), 0 0 120px rgba(34, 224, 125, 0.1)",
+                  fontWeight: 900,
+                }}
+              >
                 <CountUp target={stat.target} suffix={stat.suffix} />
               </div>
               <div className="flex flex-col gap-2">
