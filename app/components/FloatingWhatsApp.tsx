@@ -41,7 +41,7 @@ export default function FloatingWhatsApp() {
                 className="bg-[#111114] border border-[#1F1F23] rounded-xl px-4 py-2 shadow-[0_4px_24px_rgba(0,0,0,0.5)]"
               >
                 <p className="text-[#F4F4F5] text-sm font-medium whitespace-nowrap">
-                  Habla con Quekas
+                  Ing. Brian QM
                 </p>
                 <p className="text-[#A1A1AA] text-xs font-mono-numbers">461 149 1940</p>
               </motion.div>

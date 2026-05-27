@@ -271,7 +271,7 @@ export default function Hero() {
               </button>
               <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn-secondary">
                 <MessageCircle size={18} />
-                Habla con Quekas — 461 149 1940
+                Habla con Ing. Brian QM — 461 149 1940
               </a>
             </motion.div>
 

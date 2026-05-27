@@ -3,8 +3,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import QMEnergyLogo from "./QMEnergyLogo";
-import HechoEnMexicoBadge from "./HechoEnMexicoBadge";
 
 const WA_NUMBER = "524611491940";
 const WA_MSG = "Hola, quiero mi diagnóstico gratuito de energía solar";
@@ -52,17 +50,29 @@ export default function Navbar() {
       }`}
     >
       <nav className="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between gap-6">
-        {/* Logo + Hecho en México badge */}
-        <div className="flex items-center gap-3 flex-shrink-0">
-          <button
-            onClick={() => handleNavClick("#inicio")}
-            className="flex items-center gap-2.5 cursor-pointer group"
-          >
-            <QMEnergyLogo size={26} className="transition-transform duration-300 group-hover:scale-110" />
-            <span className="font-display text-[#F4F4F5] text-lg tracking-widest group-hover:text-[#22E07D] transition-colors duration-300">QM ENERGY</span>
-          </button>
-          <HechoEnMexicoBadge className="hidden lg:block h-12 w-auto opacity-75 hover:opacity-100 transition-opacity" />
-        </div>
+
+        {/* Logo */}
+        <button
+          onClick={() => handleNavClick("#inicio")}
+          className="flex items-center gap-2.5 cursor-pointer group flex-shrink-0"
+        >
+          {/* QM Energy logo image — se muestra como icono cuadrado 40×40 */}
+          <div className="w-10 h-10 rounded-lg overflow-hidden flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+            <img
+              src="/qm-logo.png"
+              alt="QM Energy"
+              style={{
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                objectPosition: "50% 42%",
+              }}
+            />
+          </div>
+          <span className="font-display text-[#F4F4F5] text-lg tracking-widest group-hover:text-[#22E07D] transition-colors duration-300">
+            QM ENERGY
+          </span>
+        </button>
 
         {/* Desktop links */}
         <ul className="hidden md:flex items-center gap-6 flex-1 justify-center">
