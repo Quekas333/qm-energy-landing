@@ -13,7 +13,7 @@ const cards = [
   {
     icon: HardHat,
     title: "Conocimiento de ingeniero, no de vendedor",
-    body: "Quekas instala personalmente. Conoce las normativas. No improvisamos.",
+    body: "Brian Quezada instala personalmente. Conoce las normativas. No improvisamos.",
   },
   {
     icon: Smartphone,

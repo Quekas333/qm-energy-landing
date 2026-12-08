@@ -5,8 +5,8 @@ import { motion } from "framer-motion";
 import { ArrowRight, MessageCircle, ChevronDown, TrendingUp } from "lucide-react";
 import Image from "next/image";
 
-const WA_NUMBER = "524611491940";
-const WA_MSG = "Hola, quiero mi diagnóstico gratuito de energía solar";
+const WA_NUMBER = "524614021579";
+const WA_MSG = "Hola, vi su página. Les mando foto de mi recibo de CFE para el diagnóstico gratuito.";
 
 // ~15,000 negocios en Celaya × $4,500 MXN/mes promedio ≈ $67.5M/mes → $26.19/seg
 const RATE_PER_SEC = 26.19;
@@ -271,7 +271,7 @@ export default function Hero() {
               </button>
               <a href={waHref} target="_blank" rel="noopener noreferrer" className="btn-secondary">
                 <MessageCircle size={18} />
-                Habla con Ing. Brian QM — 461 149 1940
+                Escríbenos por WhatsApp — 461 402 1579
               </a>
             </motion.div>
 

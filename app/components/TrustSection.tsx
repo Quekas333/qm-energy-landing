@@ -1,30 +1,13 @@
 "use client";
 
-import { useRef, useState, useEffect } from "react";
+import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 
-function CountUp({ target, suffix = "" }: { target: number; suffix?: string }) {
-  const [val, setVal] = useState(0);
-  const spanRef = useRef<HTMLSpanElement>(null);
-  const isInView = useInView(spanRef, { once: true });
-
-  useEffect(() => {
-    if (!isInView) return;
-    if (target === 0) { setVal(0); return; }
-    const duration = 1600;
-    const startTime = Date.now();
-    const tick = setInterval(() => {
-      const progress = Math.min((Date.now() - startTime) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setVal(Math.round(eased * target));
-      if (progress >= 1) clearInterval(tick);
-    }, 16);
-    return () => clearInterval(tick);
-  }, [isInView, target]);
-
+function CountUp({ target, prefix = "", suffix = "" }: { target: number; prefix?: string; suffix?: string }) {
+  // Valor final renderizado desde el servidor: nunca se muestra un 0.
   return (
-    <span ref={spanRef} className="font-mono-numbers">
-      {val}{suffix}
+    <span className="font-mono-numbers">
+      {prefix}{target}{suffix}
     </span>
   );
 }
@@ -32,6 +15,7 @@ function CountUp({ target, suffix = "" }: { target: number; suffix?: string }) {
 const stats = [
   {
     target: 1,
+    prefix: "+",
     suffix: " año",
     label: "En operación",
     description:
@@ -94,7 +78,7 @@ export default function TrustSection() {
                   fontWeight: 900,
                 }}
               >
-                <CountUp target={stat.target} suffix={stat.suffix} />
+                <CountUp target={stat.target} prefix={stat.prefix} suffix={stat.suffix} />
               </div>
               <div className="flex flex-col gap-2">
                 <p className="text-[#F4F4F5] font-semibold text-base">{stat.label}</p>

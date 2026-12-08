@@ -3,7 +3,6 @@ import Founder from "@/app/components/Founder";
 import ROICalculator from "@/app/components/ROICalculator";
 import WhyDifferent from "@/app/components/WhyDifferent";
 import BeforeAfter from "@/app/components/BeforeAfter";
-import SuccessStories from "@/app/components/SuccessStories";
 import HowItWorks from "@/app/components/HowItWorks";
 import Equipment from "@/app/components/Equipment";
 import FAQ from "@/app/components/FAQ";
@@ -28,7 +27,6 @@ export default function Home() {
       <ROICalculator />
       <WhyDifferent />
       <BeforeAfter />
-      <SuccessStories />
       <HowItWorks />
       <Equipment />
       <LocationSection />
