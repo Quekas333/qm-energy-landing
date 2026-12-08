@@ -2,12 +2,12 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { MapPin, Phone, FileText, ExternalLink } from "lucide-react";
+import { MapPin, Phone, ExternalLink } from "lucide-react";
 import QMEnergyLogo from "./QMEnergyLogo";
 
-const WA_NUMBER = "524611491940";
+const WA_NUMBER = "524614021579";
 const WA_MESSAGE =
-  "Hola, vi su página y quiero agendar un diagnóstico gratuito de energía solar";
+  "Hola, vi su página. Les mando foto de mi recibo de CFE para el diagnóstico gratuito.";
 
 const navLinks = [
   { label: "Inicio", href: "#inicio" },
@@ -69,7 +69,7 @@ export default function Footer() {
               className="btn-primary self-start text-sm px-5 py-3"
             >
               <WaIcon />
-              Habla con Quekas — 461 149 1940
+              Escríbenos por WhatsApp — 461 402 1579
             </a>
           </div>
 
@@ -103,9 +103,8 @@ export default function Footer() {
                   </IconBox>
                   <div>
                     <p className="text-[#F4F4F5] text-sm group-hover:text-[#25D366] transition-colors">
-                      Habla con Quekas
+                      Escríbenos por WhatsApp — 461 402 1579
                     </p>
-                    <p className="text-[#71717A] text-xs font-mono-numbers">461 149 1940</p>
                   </div>
                 </a>
               </li>
@@ -121,17 +120,6 @@ export default function Footer() {
                   <p className="text-[#71717A] text-xs">México</p>
                   {/* TODO: Reemplazar con coordenadas reales de Google Maps */}
                   {/* <a href="https://maps.google.com/?q=..." target="_blank" rel="noopener noreferrer" className="text-[#22E07D] text-xs flex items-center gap-1 mt-0.5 hover:underline"><ExternalLink size={10} /> Ver en mapa</a> */}
-                </div>
-              </li>
-
-              {/* RFC */}
-              <li className="flex items-center gap-3">
-                <IconBox>
-                  <FileText size={14} className="text-[#22E07D]" />
-                </IconBox>
-                <div>
-                  {/* TODO: Agregar RFC */}
-                  <p className="text-[#A1A1AA] text-sm">RFC: <span className="text-[#71717A]">— pendiente —</span></p>
                 </div>
               </li>
 

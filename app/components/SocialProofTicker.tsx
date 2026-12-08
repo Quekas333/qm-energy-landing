@@ -1,13 +1,12 @@
 "use client";
 
-const messages = [
-  "✓ Paletería en Centro ahorró $5,400/mes",
-  "✓ Lavandería en Col. Jardines redujo factura 77%",
-  "✓ Tienda de abarrotes recuperó inversión en 32 meses",
+const baseMessages = [
   "✓ Diagnóstico gratuito en menos de 24 horas",
-  "✓ Taller mecánico en Zona Industrial bajó su factura $8,200/mes",
-  "✓ Sistema instalado en 1 día, ahorro desde el primer mes",
+  "✓ Instalación en 1 a 5 días según el tamaño, ahorro desde el primer mes",
 ];
+
+// Se repiten para que el ticker llene pantallas anchas sin huecos.
+const messages = [...baseMessages, ...baseMessages, ...baseMessages, ...baseMessages];
 
 export default function SocialProofTicker() {
   return (

@@ -67,9 +67,9 @@ function CounterOnView({
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const isInView = useInView(ref, { once: true });
-  const mv = useMotionValue(0);
+  const mv = useMotionValue(value);
   const spring = useSpring(mv, { stiffness: 30, damping: 15 });
-  const [display, setDisplay] = useState(0);
+  const [display, setDisplay] = useState(value);
 
   useEffect(() => {
     if (isInView) mv.set(value);

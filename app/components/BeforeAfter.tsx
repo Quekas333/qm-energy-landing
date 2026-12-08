@@ -149,7 +149,7 @@ export default function BeforeAfter() {
                 "80% de ahorro real en consumo",
                 "Generación visible en app",
                 "Cobros fijos conocidos y estables",
-                "Retorno de inversión: 32 meses",
+                "Retorno de inversión: ~28 meses (ejemplo con recibo de $8,000/mes)",
               ].map((item) => (
                 <li key={item} className="flex items-center gap-2 text-[#e0e0e0] text-sm">
                   <span className="text-[#22E07D]">✓</span>
@@ -161,9 +161,9 @@ export default function BeforeAfter() {
             {/* Savings badge */}
             <div className="bg-[rgba(0,255,136,0.08)] border border-[rgba(0,255,136,0.2)] rounded-xl px-4 py-3 text-center">
               <p className="text-[#22E07D] font-bold text-2xl glow-green-text">
-                $9,200 MXN/mes
+                $5,600 MXN/mes
               </p>
-              <p className="text-[#a0a0a0] text-sm">de ahorro neto mensual</p>
+              <p className="text-[#a0a0a0] text-sm">de ahorro mensual estimado — ejemplo con recibo de $8,000/mes</p>
             </div>
           </motion.div>
         </div>

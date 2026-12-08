@@ -23,7 +23,7 @@ const steps = [
     num: "03",
     icon: Wrench,
     title: "Instalación e integración industrial",
-    body: "Sistemas industriales en 2–5 días. Material disponible en máximo 15 días tras el anticipo.",
+    body: "Instalación en 1 a 5 días según el tamaño. Material disponible en máximo 15 días tras el anticipo.",
     detail: "Garantía de instalación: 1 año",
   },
 ];

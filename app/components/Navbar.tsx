@@ -4,13 +4,12 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 
-const WA_NUMBER = "524611491940";
-const WA_MSG = "Hola, quiero mi diagnóstico gratuito de energía solar";
+const WA_NUMBER = "524614021579";
+const WA_MSG = "Hola, vi su página. Les mando foto de mi recibo de CFE para el diagnóstico gratuito.";
 
 const navLinks = [
   { label: "Calculadora", href: "#calculadora" },
   { label: "Cómo funciona", href: "#como-funciona" },
-  { label: "Casos", href: "#casos" },
   { label: "FAQ", href: "#faq" },
   { label: "Contacto", href: "#contacto" },
 ];

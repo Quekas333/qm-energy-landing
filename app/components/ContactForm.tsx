@@ -47,7 +47,7 @@ export default function ContactForm() {
     const msg = encodeURIComponent(
       `Hola, me llamo ${data.nombre}. Tengo un ${data.tipoBusiness} y pago ${data.facturaRange} de CFE al mes. Quiero mi diagnóstico gratuito.`
     );
-    window.open(`https://wa.me/524611491940?text=${msg}`, "_blank");
+    window.open(`https://wa.me/524614021579?text=${msg}`, "_blank");
     setSubmitted(true);
   };
 
@@ -87,7 +87,7 @@ export default function ContactForm() {
               ¡Mensaje enviado!
             </h3>
             <p className="text-[#a0a0a0]">
-              Te abrimos WhatsApp. Quekas te responderá en menos de 2 horas.
+              Te abrimos WhatsApp. Brian Quezada te responderá en menos de 2 horas.
             </p>
           </motion.div>
         ) : (

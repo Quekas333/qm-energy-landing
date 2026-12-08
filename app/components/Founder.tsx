@@ -5,10 +5,7 @@ import { motion, useInView } from "framer-motion";
 import { CheckCircle, ArrowDown } from "lucide-react";
 
 const credentials = [
-  "Ex Líder de Ingeniería en Terra",
-  "Instalador certificado",
   "Conocimiento de normativas CFE",
-  "Más de 50 instalaciones supervisadas",
   "100% de proyectos entregados",
 ];
 
@@ -50,20 +47,6 @@ export default function Founder() {
           {/* Photo + quote layout */}
           <div className="relative z-10 flex flex-col md:flex-row items-center gap-10 md:gap-14">
 
-            {/* Founder photo placeholder */}
-            <div className="flex-shrink-0 flex flex-col items-center gap-3">
-              {/* TODO: Reemplazar con imagen real en /public/founder-placeholder.jpg */}
-              <div
-                className="w-[200px] h-[200px] rounded-full overflow-hidden border-2 border-[#22E07D]"
-                style={{ boxShadow: "0 0 40px rgba(34, 224, 125, 0.15), 0 0 80px rgba(34, 224, 125, 0.05)" }}
-              >
-                <div className="w-full h-full bg-[#18181C] flex flex-col items-center justify-center gap-2">
-                  <span className="font-display text-[#22E07D] text-7xl leading-none" style={{ letterSpacing: "-0.04em" }}>Q</span>
-                  <span className="text-[#71717A] text-[10px] tracking-[0.2em] uppercase">Foto pendiente</span>
-                </div>
-              </div>
-            </div>
-
             {/* Quote text */}
             <blockquote className="text-left">
               <p className="eyebrow mb-6">El fundador</p>
@@ -75,7 +58,7 @@ export default function Founder() {
                 "
               </p>
               <footer className="text-[#A1A1AA] text-base tracking-wide">
-                — Quekas, Ingeniero Fundador
+                — Brian Quezada, Ingeniero en Energía · Fundador
               </footer>
             </blockquote>
           </div>
